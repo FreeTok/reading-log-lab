@@ -5,4 +5,4 @@ def read_pages(path):
 
 if __name__ == "__main__":
     pages = read_pages("pages.txt")
-    print("Страниц:", sum(pages))
+    print("Прочитано страниц:", sum(pages))
