@@ -23,7 +23,7 @@ def summary(pages, goal=15):
     days = goal_days(pages, goal)
     return (
         f"Прочитано страниц: {sum(pages)}\n"
-        f"Лучшая серия в днях: {longest_streak(pages)}\n"
+        f"Дней подряд без пропусков (рекорд): {longest_streak(pages)}\n"
         f"Цель от {goal} страниц: {days} из {len(pages)} дн."
     )
 
