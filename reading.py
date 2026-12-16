@@ -18,4 +18,4 @@ def longest_streak(pages):
 if __name__ == "__main__":
     pages = read_pages("pages.txt")
     print("Прочитано страниц:", sum(pages))
-    print("Лучшая серия в днях:", longest_streak(pages))
+    print("Дней подряд без пропусков (рекорд):", longest_streak(pages))
