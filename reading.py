@@ -15,7 +15,19 @@ def longest_streak(pages):
     return best
 
 
+def goal_days(pages, goal):
+    return sum(count >= goal for count in pages)
+
+
+def summary(pages, goal=15):
+    days = goal_days(pages, goal)
+    return (
+        f"Прочитано страниц: {sum(pages)}\n"
+        f"Лучшая серия в днях: {longest_streak(pages)}\n"
+        f"Цель от {goal} страниц: {days} из {len(pages)} дн."
+    )
+
+
 if __name__ == "__main__":
     pages = read_pages("pages.txt")
-    print("Прочитано страниц:", sum(pages))
-    print("Лучшая серия в днях:", longest_streak(pages))
+    print(summary(pages))
